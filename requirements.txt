@@ -1,0 +1,15 @@
+# Runtime
+tensorflow>=2.16        # Python 3.13 needs tensorflow>=2.20
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+opencv-python
+pillow
+tabulate                # pandas.to_markdown in scripts/compare_results.py
+streamlit               # demo app only
+
+# Development / documentation
+pytest
+python-pptx             # only if you re-generate presentation/slides.pptx
